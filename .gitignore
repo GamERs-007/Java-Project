@@ -27,3 +27,15 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Maven / local generated files ###
+/target/
+/.m2/
+/.tools/
+/results/
+/training/
+.idea/
+*.iml
+*.log
+.env
+.env.*
